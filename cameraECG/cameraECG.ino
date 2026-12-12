@@ -405,7 +405,7 @@ void sendStreamLink(int type, String streamLink)
     }
     else
     {
-      for (int i = 2; i > 0; i++)
+      for (int i = 2; i > 0; i--)
       {
         httpResponseCode = http.POST(httpRequestData);
         if (httpResponseCode == 200)
